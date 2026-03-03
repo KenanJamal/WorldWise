@@ -1,0 +1,76 @@
+{
+  "cities": [
+    {
+      "id": "3446",
+      "cityName": "English Channel",
+      "country": "France",
+      "emoji": "FR",
+      "date": "2026-03-02T11:26:37.653Z",
+      "notes": "",
+      "position": {
+        "lat": 48.812310545747145,
+        "lng": -3.8887230643634556
+      }
+    },
+    {
+      "id": "dae2",
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "DE",
+      "date": "2026-03-03T00:46:40.918Z",
+      "notes": "",
+      "position": {
+        "lat": 52.549439712527715,
+        "lng": 13.351457702005076
+      }
+    },
+    {
+      "id": "fb3f",
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "DE",
+      "date": "2026-03-03T00:46:46.867Z",
+      "notes": "",
+      "position": {
+        "lat": 52.552157561242176,
+        "lng": 13.301340076070232
+      }
+    },
+    {
+      "id": "1ee2",
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "ES",
+      "date": "2026-03-03T00:51:34.667Z",
+      "notes": "",
+      "position": {
+        "lat": 40.01895327523824,
+        "lng": -0.04087159728524803
+      }
+    },
+    {
+      "id": "5a8a",
+      "cityName": "Plouneventer",
+      "country": "France",
+      "emoji": "FR",
+      "date": "2026-03-03T00:55:25.194Z",
+      "notes": "",
+      "position": {
+        "lat": 48.53157451662742,
+        "lng": -4.2054835160521264
+      }
+    },
+    {
+      "id": "3174",
+      "cityName": "Breles",
+      "country": "France",
+      "emoji": "FR",
+      "date": "2026-03-03T00:55:34.960Z",
+      "notes": "fdsfsd",
+      "position": {
+        "lat": 48.48416671848737,
+        "lng": -4.674998287782085
+      }
+    }
+  ]
+}

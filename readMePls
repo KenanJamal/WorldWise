@@ -1,0 +1,43 @@
+# 🌍 WorldWise - Travel Tracker
+
+A modern React application that helps travelers track and log their visited cities around the world. Built with interactive maps, location data, and a clean user interface.
+
+## ✨ Features
+
+- 🗺️ **Interactive Map** - Visualize visited locations using Leaflet maps
+- 📍 **City Management** - Add, view, and delete visited cities
+- 📊 **Statistics** - Track number of visited countries and cities
+- 🔐 **Authentication** - Simple login system with fake authentication context
+- 📝 **Notes** - Add personal notes and details for each visit
+
+## 🛠️ Technologies Used
+
+- **React 18** - UI library with hooks and functional components
+- **React Router v6** - Navigation and route protection
+- **Context API + useReducer** - State management
+- **Leaflet** - Interactive maps
+- **Vite** - Build tool and development server
+- **CSS Modules** - Scoped styling
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+## 🚀 Installation & Setup
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/yourusername/worldwise.git
+   cd worldwise
+   ```
+2. Install dependencies:
+   npm install
+3. Start the JSON Server:
+   npm run server
+4. In a new terminal window, start the React development server:
+   npm run dev
+
+   and enjoy :)
