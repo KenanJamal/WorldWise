@@ -71,6 +71,30 @@
         "lat": 48.48416671848737,
         "lng": -4.674998287782085
       }
+    },
+    {
+      "id": "bff5",
+      "cityName": "Korenovskiy Rayon",
+      "country": "Russian Federation (the)",
+      "emoji": "RU",
+      "date": "2026-03-06T23:50:56.809Z",
+      "notes": "",
+      "position": {
+        "lat": 45.491690366840125,
+        "lng": 39.557496446702665
+      }
+    },
+    {
+      "id": "b577",
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "ES",
+      "date": "2026-03-07T01:09:42.432Z",
+      "notes": "",
+      "position": {
+        "lat": 40.009883233189896,
+        "lng": -0.07416380545384628
+      }
     }
   ]
 }
