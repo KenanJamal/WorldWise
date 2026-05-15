@@ -25,18 +25,6 @@
       }
     },
     {
-      "id": "fb3f",
-      "cityName": "Berlin",
-      "country": "Germany",
-      "emoji": "DE",
-      "date": "2026-03-03T00:46:46.867Z",
-      "notes": "",
-      "position": {
-        "lat": 52.552157561242176,
-        "lng": 13.301340076070232
-      }
-    },
-    {
       "id": "1ee2",
       "cityName": "Castello de la Plana",
       "country": "Spain",
